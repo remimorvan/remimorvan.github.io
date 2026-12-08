@@ -1,0 +1,1097 @@
+{
+  "version": 3.1,
+  "presentation": "2026-68nqrt-dichotomy",
+  "slideDict": {
+    "new_slide": "main_slide",
+    "CSPs": "CSPs",
+    "automatic_structures": "automatic_structures",
+    "main_theorem": "main_theorem",
+    "finite_duality": "finite_duality",
+    "decidability": "decidability",
+    "undecidability": "undecidability",
+    "undecidability_regular": "undecidability_regular",
+    "3TT": "3TT",
+    "2clique": "2clique",
+    "uniform_morphism": "uniform_morphism",
+    "regular_hom_undecidable": "regular_hom_undecidable",
+    "last_zoom_of_dichotomy": "last_zoom_of_dichotomy"
+  },
+  "tree": {
+    "type": "child",
+    "name": "main-slide",
+    "id": "new_slide",
+    "enabled": "enabled",
+    "merged": false,
+    "children": [
+      {
+        "type": "child",
+        "name": "CSPs",
+        "id": "CSPs",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Homomorphism_problem__Given_structures_A_and_B__is_there_a_homomorphism_from_A_to_B__or_rather__Fix_B__Given_a_structures_A__is_there_a_homomorphism_from_A_to_B_",
+            "enabled": "enabled",
+            "name": "Homomorphism problem: Given structures A and B, is there a homomorphism from A to B?",
+            "merged": false,
+            "keywords": [
+              "Homomorphism problem: Given structures A and B, is there a homomorphism from A to B?"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "fullerene_C26",
+            "enabled": "enabled",
+            "name": "fullerene C26",
+            "merged": false,
+            "keywords": [
+              "fullerene C26"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "is_3_colourable",
+            "enabled": "enabled",
+            "name": "is 3-colourable",
+            "merged": true,
+            "keywords": [
+              "is 3-colourable"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Group_1",
+            "enabled": "enabled",
+            "name": "hom to 3-clique",
+            "merged": false,
+            "keywords": [
+              "hom",
+              "3-clique",
+              "hom to 3-clique"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "DAG",
+            "enabled": "enabled",
+            "name": "DAG",
+            "merged": false,
+            "keywords": [
+              "DAG"
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "has_paths_of_length___3",
+            "enabled": "enabled",
+            "name": "has paths of length ≤ 3",
+            "merged": true,
+            "keywords": [
+              "has paths of length ≤ 3"
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "Group_12",
+            "enabled": "enabled",
+            "name": "hom to 4-tt",
+            "merged": false,
+            "keywords": [
+              "hom",
+              "4-transitive\ntournament",
+              "hom to 4-tt"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "Homomorphism_problem__Given_structures_A_and_B__is_there_a_homomorphism_from_A_to_B_",
+            "enabled": "enabled",
+            "name": "text stroked out",
+            "merged": false,
+            "keywords": [
+              "text stroked out"
+            ],
+            "eventId": "8"
+          }
+        ],
+        "keywords": [
+          "constraint satisfaction problems as homomorphism problems",
+          "Structures. relational structures (directed graphs for illustrations). Homomorphisms. relation-preserving (edge-preserving) functions.",
+          "CSPs"
+        ],
+        "eventId": "1",
+        "originalParams": {
+          "fullerene_C26": {
+            "opacity": 1
+          },
+          "is_3_colourable": {
+            "opacity": 1
+          },
+          "DAG": {
+            "opacity": 1
+          },
+          "has_paths_of_length___3": {
+            "opacity": 1
+          },
+          "Group_12": {
+            "opacity": 1
+          },
+          "Homomorphism_problem__Given_structures_A_and_B__is_there_a_homomorphism_from_A_to_B__or_rather__Fix_B__Given_a_structures_A__is_there_a_homomorphism_from_A_to_B_": {
+            "opacity": 1
+          },
+          "Homomorphism_problem__Given_structures_A_and_B__is_there_a_homomorphism_from_A_to_B_": {
+            "opacity": 1
+          },
+          "Group_1": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "automatic structures",
+        "id": "automatic_structures",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Automatic_structures_graphs__automata__describable_in_finite_structures_graphs_",
+            "enabled": "enabled",
+            "name": "Automatic structures/graphs: automata- describable in·finite structures/graphs.",
+            "merged": false,
+            "keywords": [
+              "Automatic structures/graphs: automata- describable in·finite structures/graphs."
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "def_automatic",
+            "enabled": "enabled",
+            "name": "def automatic",
+            "merged": false,
+            "keywords": [
+              "def automatic"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "encoding",
+            "enabled": "enabled",
+            "name": "encoding",
+            "merged": false,
+            "keywords": [
+              "(aba, baaab)",
+              "encoding"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "tape_two_rows",
+            "enabled": "enabled",
+            "name": "tape two rows",
+            "merged": true,
+            "keywords": [
+              "a",
+              "b",
+              "tape two rows"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "hide",
+            "id": "tape_two_rows",
+            "enabled": "enabled",
+            "name": "tape two rows",
+            "merged": false,
+            "keywords": [
+              "tape two rows"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "tape_columns",
+            "enabled": "enabled",
+            "name": "tape columns",
+            "merged": true,
+            "keywords": [
+              "a",
+              "b",
+              "⊥",
+              "tape columns"
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "automaton_identity",
+            "enabled": "enabled",
+            "name": "automaton identity",
+            "merged": false,
+            "keywords": [
+              "a",
+              ",",
+              "b",
+              "accepts the identity relation.",
+              "automaton identity"
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "show",
+            "id": "automaton_successor",
+            "enabled": "enabled",
+            "name": "automaton successor",
+            "merged": false,
+            "keywords": [
+              "a",
+              ",",
+              "b",
+              "⊥",
+              "accepts the successor relation {(u, ua) | u ∈ Σ*}.",
+              "automaton successor"
+            ],
+            "eventId": "10"
+          },
+          {
+            "type": "show",
+            "id": "Automatic_presentation__a_regular_language_L__together_with_an_automatic_relation____Defines_an_automatic_graph_with_vertices_L_and_edges___",
+            "enabled": "enabled",
+            "name": "Automatic presentation: a regular language L, together with an automatic relation ℛ. Defines an automatic graph with vertices L and edges ℛ.",
+            "merged": false,
+            "keywords": [
+              "Automatic presentation: a regular language L, together with an automatic relation ℛ. Defines an automatic graph with vertices L and edges ℛ."
+            ],
+            "eventId": "11"
+          },
+          {
+            "type": "show",
+            "id": "tree",
+            "enabled": "enabled",
+            "name": "tree",
+            "merged": false,
+            "keywords": [
+              "𝜀",
+              "a",
+              "b",
+              "aa",
+              "ab",
+              "ba",
+              "bb",
+              "tree"
+            ],
+            "eventId": "12"
+          },
+          {
+            "type": "show",
+            "id": "Regular_homomorphism__automata_describable_homomorphism__Each_f___b__is_a_regular_language_",
+            "enabled": "enabled",
+            "name": "Regular homomorphism: automata-describable homomorphism. Each f⁻¹[b] is a regular language.",
+            "merged": false,
+            "keywords": [
+              "Regular homomorphism: automata-describable homomorphism. Each f⁻¹[b] is a regular language."
+            ],
+            "eventId": "13"
+          },
+          {
+            "type": "hide",
+            "id": "tree",
+            "enabled": "enabled",
+            "name": "tree",
+            "merged": false,
+            "keywords": [
+              "tree"
+            ],
+            "eventId": "16"
+          },
+          {
+            "type": "show",
+            "id": "tree2",
+            "enabled": "enabled",
+            "name": "tree-regcolor",
+            "merged": true,
+            "keywords": [
+              "𝜀",
+              "a",
+              "b",
+              "aa",
+              "ab",
+              "ba",
+              "bb",
+              "tree-regcolor"
+            ],
+            "eventId": "14"
+          },
+          {
+            "type": "show",
+            "id": "is_2_regularly_coulourable___has_a_regular_homomorphism_to_the_2_clique",
+            "enabled": "enabled",
+            "name": "is 2-regularly coulourable = has a regular homomorphism to the 2-clique",
+            "merged": true,
+            "keywords": [
+              "is 2-regularly coulourable = has a regular homomorphism to the 2-clique"
+            ],
+            "eventId": "15"
+          }
+        ],
+        "keywords": [
+          "is automatic when it can be described by a synchronous automaton.",
+          "accepts the identity relation.",
+          "automatic structures",
+          "a b aa ab ba bb"
+        ],
+        "eventId": "2",
+        "originalParams": {
+          "Automatic_structures_graphs__automata__describable_in_finite_structures_graphs_": {
+            "opacity": 1
+          },
+          "def_automatic": {
+            "opacity": 1
+          },
+          "encoding": {
+            "opacity": 1
+          },
+          "tape_two_rows": {
+            "opacity": 1
+          },
+          "tape_columns": {
+            "opacity": 1
+          },
+          "automaton_identity": {
+            "opacity": 1
+          },
+          "automaton_successor": {
+            "opacity": 1
+          },
+          "Automatic_presentation__a_regular_language_L__together_with_an_automatic_relation____Defines_an_automatic_graph_with_vertices_L_and_edges___": {
+            "opacity": 1
+          },
+          "tree": {
+            "opacity": 1
+          },
+          "Regular_homomorphism__automata_describable_homomorphism__Each_f___b__is_a_regular_language_": {
+            "opacity": 1
+          },
+          "tree2": {
+            "opacity": 1
+          },
+          "is_2_regularly_coulourable___has_a_regular_homomorphism_to_the_2_clique": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "main theorem",
+        "id": "main_theorem",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "theorem__part_1_",
+            "enabled": "enabled",
+            "name": "theorem (part 1)",
+            "merged": false,
+            "keywords": [
+              "theorem (part 1)"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "theorem__part_2_",
+            "enabled": "enabled",
+            "name": "theorem (part 2)",
+            "merged": false,
+            "keywords": [
+              "theorem (part 2)"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "theorem__part_2_2",
+            "enabled": "enabled",
+            "name": "theorem (part 3)",
+            "merged": false,
+            "keywords": [
+              "theorem (part 3)"
+            ],
+            "eventId": "3"
+          }
+        ],
+        "keywords": [
+          "main theorem"
+        ],
+        "eventId": "3",
+        "originalParams": {
+          "theorem__part_1_": {
+            "opacity": 1
+          },
+          "theorem__part_2_": {
+            "opacity": 1
+          },
+          "theorem__part_2_2": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "finite duality",
+        "id": "finite_duality",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "A_structure_B_has_finite_duality_when__there_exist_structures_C___C______C__such_that_for_every_structure_A__A___B___C____A__C____A_____and_C____A",
+            "enabled": "enabled",
+            "name": "A structure B has finite duality when: there exist structures C₁, C₂, …, Cₖ such that for every structure A, A → B ⇔ C₁ ↛ A, C₂ ↛ A, …, and Cₖ ↛ A",
+            "merged": false,
+            "keywords": [
+              "A structure B has finite duality when: there exist structures C₁, C₂, …, Cₖ such that for every structure A, A → B ⇔ C₁ ↛ A, C₂ ↛ A, …, and Cₖ ↛ A"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "obstructions",
+            "enabled": "enabled",
+            "name": "obstructions",
+            "merged": false,
+            "keywords": [
+              "“obstructions”",
+              "obstructions"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "A_structure_Hom_All__B__is_first_order_definable_when_there_is_no_first_order_sentence_that_describes_all_structures_A_s_t__A___B_",
+            "enabled": "enabled",
+            "name": "A structure Hom(All, B) is first-order definable when there is no first-order sentence that describes all structures A s.t. A → B.",
+            "merged": false,
+            "keywords": [
+              "A structure Hom(All, B) is first-order definable when there is no first-order sentence that describes all structures A s.t. A → B."
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "show",
+            "id": "Thm__Atserias___These_two_properties_are_equivalent_",
+            "enabled": "enabled",
+            "name": "Thm (Atserias ’08). These two properties are equivalent.",
+            "merged": false,
+            "keywords": [
+              "Thm (Atserias ’08). These two properties are equivalent."
+            ],
+            "eventId": "9"
+          },
+          {
+            "type": "child",
+            "name": "4TT",
+            "id": "3TT",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "3_TT_has_fin_dual",
+                "enabled": "enabled",
+                "name": "4-TT has fin dual",
+                "merged": false,
+                "keywords": [
+                  "a graph G",
+                  "iff G has paths of length ≤ 3  iff G has no path of length ≥ 4",
+                  "G",
+                  "iff",
+                  "hom",
+                  "4-TT has fin dual"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "3_TT_is_FO",
+                "enabled": "enabled",
+                "name": "4-TT is FO",
+                "merged": false,
+                "keywords": [
+                  "a graph G",
+                  "G",
+                  "iff",
+                  "hom",
+                  "iff G ⊧ ¬ ∃x, x0 → x1 ∧ ⋯ ∧ x3 → x4",
+                  "4-TT is FO"
+                ],
+                "eventId": "2"
+              }
+            ],
+            "keywords": [
+              "Example: the 4-transitive tournament\nhas finite duality.",
+              "Example: the 4-transitive tournament\nhas a first-order definable homomorphism problem.",
+              "4TT"
+            ],
+            "eventId": "6",
+            "originalParams": {
+              "3_TT_is_FO": {
+                "opacity": 1
+              },
+              "3_TT_has_fin_dual": {
+                "opacity": 1
+              }
+            }
+          },
+          {
+            "type": "child",
+            "name": "2clique",
+            "id": "2clique",
+            "enabled": "enabled",
+            "merged": true,
+            "children": [
+              {
+                "type": "show",
+                "id": "2_clique_not_fin_dual",
+                "enabled": "enabled",
+                "name": "2-clique not fin dual",
+                "merged": false,
+                "keywords": [
+                  "infinite & we cannot do better",
+                  "a graph G",
+                  "hom",
+                  "iff. A is 2-colourable iff. A has no cycle of odd length",
+                  "iff",
+                  "G",
+                  ",",
+                  ", …",
+                  "and",
+                  "2-clique not fin dual"
+                ],
+                "eventId": "2"
+              }
+            ],
+            "keywords": [
+              "Example. the 2-clique does not have finite duality.",
+              "2clique"
+            ],
+            "eventId": "7",
+            "originalParams": {
+              "2_clique_not_fin_dual": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "finite duality & first-order definability",
+          "finite duality"
+        ],
+        "eventId": "4",
+        "originalParams": {
+          "A_structure_B_has_finite_duality_when__there_exist_structures_C___C______C__such_that_for_every_structure_A__A___B___C____A__C____A_____and_C____A": {
+            "opacity": 1
+          },
+          "obstructions": {
+            "opacity": 1
+          },
+          "A_structure_Hom_All__B__is_first_order_definable_when_there_is_no_first_order_sentence_that_describes_all_structures_A_s_t__A___B_": {
+            "opacity": 1
+          },
+          "Thm__Atserias___These_two_properties_are_equivalent_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "decidability",
+        "id": "decidability",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "arbitrary_homomorphisms",
+            "enabled": "enabled",
+            "name": "arbitrary homomorphisms",
+            "merged": false,
+            "keywords": [
+              "arbitrary homomorphisms"
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "regular_homomorphisms",
+            "enabled": "enabled",
+            "name": "regular homomorphisms",
+            "merged": true,
+            "keywords": [
+              "regular homomorphisms"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "Key_ingredient__FO_is_decidable_over_automatic_structure__Hodgson__83____Proof_idea__build_synchronous_automata_by_induction_on_the_formula_",
+            "enabled": "enabled",
+            "name": "Key ingredient: FO is decidable over automatic structures (Hodgson ’83).  Proof idea: build synchronous automata by induction on the formula.",
+            "merged": false,
+            "keywords": [
+              "Key ingredient: FO is decidable over automatic structures (Hodgson ’83).  Proof idea: build synchronous automata by induction on the formula."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "child",
+            "name": "uniform morphism",
+            "id": "uniform_morphism",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Proof_idea_",
+                "enabled": "enabled",
+                "name": "Proof idea:",
+                "merged": false,
+                "keywords": [
+                  "Proof idea:"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Def__Hom_All__B__has_uniformly_first_order_definable_homomorphisms_when_for_every_b___B__there_exists_a_FO_formula___b_x__over_s_t__1__for_every_structure_A__for_every_a___A__there_is_at_most_one_b_s_t___A__a______b_x__",
+                "enabled": "enabled",
+                "name": "Def. Hom(All, B) has uniformly first-order definable homomorphisms when for every b ∈ B, there exists a FO formula φ_b(x) over s.t. 1. for every structure A, for every a ∈ A, there is at most one b s.t. (A, a) ⊧ φ_b(x);",
+                "merged": true,
+                "keywords": [
+                  "Def. Hom(All, B) has uniformly first-order definable homomorphisms when for every b ∈ B, there exists a FO formula φ_b(x) over s.t. 1. for every structure A, for every a ∈ A, there is at most one b s.t. (A, a) ⊧ φ_b(x);"
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "___b_a_",
+                "enabled": "enabled",
+                "name": ":= b(a)",
+                "merged": false,
+                "keywords": [
+                  ":= b(a)"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "Arrow_19",
+                "enabled": "enabled",
+                "name": "Arrow 19",
+                "merged": true,
+                "keywords": [
+                  "Arrow 19"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "2__if_b_a__is_undefined_for_some_a__then_there_are_not_homomorphism_from_A_to_B__3__otherwise__a___b_a__is_a_homomorphism_from_A_to_B_",
+                "enabled": "enabled",
+                "name": "2. if b(a) is undefined for some a, then there are not homomorphism from A to B; 3. otherwise, a ↦ b(a) is a homomorphism from A to B.",
+                "merged": false,
+                "keywords": [
+                  "2. if b(a) is undefined for some a, then there are not homomorphism from A to B; 3. otherwise, a ↦ b(a) is a homomorphism from A to B."
+                ],
+                "eventId": "5"
+              },
+              {
+                "type": "show",
+                "id": "Lemma__Hom_All__B__is_FO_definable_iff_it_has_uniformly_FO_definable_homomorphisms_",
+                "enabled": "enabled",
+                "name": "Lemma. Hom(All, B) is FO-definable iff it has uniformly FO-definable homomorphisms.",
+                "merged": false,
+                "keywords": [
+                  "Lemma. Hom(All, B) is FO-definable iff it has uniformly FO-definable homomorphisms."
+                ],
+                "eventId": "6"
+              }
+            ],
+            "keywords": [
+              "Goal. If Hom(All, B) is FO-definable, then HomReg(Aut, B) is decidable.",
+              "uniform morphism"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Proof_idea_": {
+                "opacity": 1
+              },
+              "Def__Hom_All__B__has_uniformly_first_order_definable_homomorphisms_when_for_every_b___B__there_exists_a_FO_formula___b_x__over_s_t__1__for_every_structure_A__for_every_a___A__there_is_at_most_one_b_s_t___A__a______b_x__": {
+                "opacity": 1
+              },
+              "___b_a_": {
+                "opacity": 1
+              },
+              "Arrow_19": {
+                "opacity": 1
+              },
+              "2__if_b_a__is_undefined_for_some_a__then_there_are_not_homomorphism_from_A_to_B__3__otherwise__a___b_a__is_a_homomorphism_from_A_to_B_": {
+                "opacity": 1
+              },
+              "Lemma__Hom_All__B__is_FO_definable_iff_it_has_uniformly_FO_definable_homomorphisms_": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "Lemma. If B has finite duality (i.e. Hom(All, B) is FO-definable), then: Hom(Aut, B) is decidable, and HomReg(Aut, B) is decidable.",
+          "proving decidability",
+          "decidability"
+        ],
+        "eventId": "5",
+        "originalParams": {
+          "arbitrary_homomorphisms": {
+            "opacity": 1
+          },
+          "regular_homomorphisms": {
+            "opacity": 1
+          },
+          "Key_ingredient__FO_is_decidable_over_automatic_structure__Hodgson__83____Proof_idea__build_synchronous_automata_by_induction_on_the_formula_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "summary_decidability",
+        "enabled": "enabled",
+        "name": "summary decidability",
+        "merged": false,
+        "keywords": [
+          "Key ingredients for decidability: FO is decidable on automatic graphs equivalence between “structures s.t. A → B are FO-def” and “witnesses that A → B are FO-def”.",
+          "summary decidability"
+        ],
+        "eventId": "8"
+      },
+      {
+        "type": "child",
+        "name": "undecidability: reach",
+        "id": "undecidability",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [
+          {
+            "type": "show",
+            "id": "Group_2",
+            "enabled": "enabled",
+            "name": "config is automatic",
+            "merged": false,
+            "keywords": [
+              "Proposition (Folklore). The configuration graph of any Turing machine is an automatic graph.",
+              "vertices: configurations uqv q: current state u: tape content, before head v: tape content, after head",
+              "config is automatic"
+            ],
+            "eventId": "1"
+          },
+          {
+            "type": "show",
+            "id": "Coro__The_reachability_problem_over_automatic_graphs_is_undecidable__RE_complete__",
+            "enabled": "enabled",
+            "name": "Coro. The reachability problem over automatic graphs is undecidable (RE-complete).",
+            "merged": false,
+            "keywords": [
+              "Coro. The reachability problem over automatic graphs is undecidable (RE-complete)."
+            ],
+            "eventId": "2"
+          }
+        ],
+        "keywords": [
+          "undecidability over automatic structures",
+          "undecidability: reach"
+        ],
+        "eventId": "6",
+        "originalParams": {
+          "Group_2": {
+            "opacity": 1
+          },
+          "Coro__The_reachability_problem_over_automatic_graphs_is_undecidable__RE_complete__": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "child",
+        "name": "undecidability: hom",
+        "id": "undecidability_regular",
+        "enabled": "enabled",
+        "merged": true,
+        "children": [
+          {
+            "type": "show",
+            "id": "Thm__Larose___Tesson__09___If_B_does_not_have_finite_duality__then_there_is_a_reduction_from__undirected__graph_reachability_to_Hom_Fin__B__",
+            "enabled": "enabled",
+            "name": "Thm (Larose & Tesson ’09). If B does not have finite duality, then there is a reduction from (undirected) graph reachability to Hom(Fin, B).",
+            "merged": false,
+            "keywords": [
+              "Thm (Larose & Tesson ’09). If B does not have finite duality, then there is a reduction from (undirected) graph reachability to Hom(Fin, B)."
+            ],
+            "eventId": "2"
+          },
+          {
+            "type": "show",
+            "id": "Proof_idea__Associate_to_every_B_a_structure_B_X_such_that_B_has_finite_duality___some_path_condition_on_B_X__Reduce_a_non_reachability_instance__G_s_t__to_G___X_____B",
+            "enabled": "enabled",
+            "name": "Proof idea. Associate to every B a structure BX such that B has finite duality ⇔ some path condition on BX. Reduce a non-reachability instance (G, s, t) to G × X →^? B",
+            "merged": false,
+            "keywords": [
+              "Proof idea. Associate to every B a structure BX such that B has finite duality ⇔ some path condition on BX. Reduce a non-reachability instance (G, s, t) to G × X →^? B"
+            ],
+            "eventId": "3"
+          },
+          {
+            "type": "show",
+            "id": "__G___B_X_",
+            "enabled": "enabled",
+            "name": "≈ G → BX.",
+            "merged": false,
+            "keywords": [
+              "≈ G → BX."
+            ],
+            "eventId": "4"
+          },
+          {
+            "type": "show",
+            "id": "Goal__Use_this_idea_to_show__if_B_does_not_have_finite_duality__then_Hom_Aut__B__and_HomReg_Aut__B__are_undecidable_",
+            "enabled": "enabled",
+            "name": "Goal. Use this idea to show: if B does not have finite duality, then Hom(Aut, B) and HomReg(Aut, B) are undecidable.",
+            "merged": false,
+            "keywords": [
+              "Goal. Use this idea to show: if B does not have finite duality, then Hom(Aut, B) and HomReg(Aut, B) are undecidable."
+            ],
+            "eventId": "5"
+          },
+          {
+            "type": "show",
+            "id": "arbitrary_homomorphisms",
+            "enabled": "enabled",
+            "name": "arbitrary homomorphisms",
+            "merged": false,
+            "keywords": [
+              "arbitrary homomorphisms"
+            ],
+            "eventId": "6"
+          },
+          {
+            "type": "show",
+            "id": "regular_homomorphisms",
+            "enabled": "enabled",
+            "name": "regular homomorphisms",
+            "merged": true,
+            "keywords": [
+              "regular homomorphisms"
+            ],
+            "eventId": "7"
+          },
+          {
+            "type": "show",
+            "id": "Same_reduction__and_show_that_the_construction_preserves_automaticity_",
+            "enabled": "enabled",
+            "name": "Same reduction, and show that the construction preserves automaticity.",
+            "merged": false,
+            "keywords": [
+              "Same reduction, and show that the construction preserves automaticity."
+            ],
+            "eventId": "8"
+          },
+          {
+            "type": "child",
+            "name": "regular hom undecidable",
+            "id": "regular_hom_undecidable",
+            "enabled": "enabled",
+            "merged": false,
+            "children": [
+              {
+                "type": "show",
+                "id": "Def__Regular_Unconnectivity_in_Automatic_Graphs__Input__An_automatic_presentation_of_a_graph_G__two_nodes_s__t__Output__Is_there_a_regular_language_L_such_that_s___L__t___L_and__L_is_a_union_of_connected_components_of_G_",
+                "enabled": "enabled",
+                "name": "Def. Regular Unconnectivity in Automatic Graphs. Input: An automatic presentation of a graph G, two nodes s, t. Output: Is there a regular language L such that s ∈ L, t ∉ L and  L is a union of connected components of G?",
+                "merged": false,
+                "keywords": [
+                  "Def. Regular Unconnectivity in Automatic Graphs. Input: An automatic presentation of a graph G, two nodes s, t. Output: Is there a regular language L such that s ∈ L, t ∉ L and  L is a union of connected components of G?"
+                ],
+                "eventId": "1"
+              },
+              {
+                "type": "show",
+                "id": "Theorem__This_problem_is_undecidable__RE_complete__",
+                "enabled": "enabled",
+                "name": "Theorem. This problem is undecidable (RE-complete).",
+                "merged": false,
+                "keywords": [
+                  "Theorem. This problem is undecidable (RE-complete)."
+                ],
+                "eventId": "2"
+              },
+              {
+                "type": "show",
+                "id": "halting_linear",
+                "enabled": "enabled",
+                "name": "halting linear",
+                "merged": false,
+                "keywords": [
+                  "Halting problem for linear Turing machines",
+                  "?",
+                  "init",
+                  "· · ·",
+                  "halt",
+                  "halting linear"
+                ],
+                "eventId": "3"
+              },
+              {
+                "type": "show",
+                "id": "regular_reachability",
+                "enabled": "enabled",
+                "name": "regular reachability",
+                "merged": false,
+                "keywords": [
+                  "reachable conf.",
+                  "no predecessor",
+                  "· · ·",
+                  "Regular reachability in automatic graphs",
+                  "(Barceló, Figueira & M., ’23)",
+                  "regular reachability"
+                ],
+                "eventId": "4"
+              },
+              {
+                "type": "show",
+                "id": "Group_2",
+                "enabled": "enabled",
+                "name": "regular unconnectibity",
+                "merged": false,
+                "keywords": [
+                  "· · ·",
+                  "s",
+                  "t",
+                  "Regular unconnectivity in automatic graphs",
+                  "regular unconnectibity"
+                ],
+                "eventId": "5"
+              }
+            ],
+            "keywords": [
+              "Use the same reduction from unreachability to the homomorphism problem. Question. Which condition on reachability enforces/prevents regularity?",
+              "regular hom undecidable"
+            ],
+            "eventId": "1",
+            "originalParams": {
+              "Def__Regular_Unconnectivity_in_Automatic_Graphs__Input__An_automatic_presentation_of_a_graph_G__two_nodes_s__t__Output__Is_there_a_regular_language_L_such_that_s___L__t___L_and__L_is_a_union_of_connected_components_of_G_": {
+                "opacity": 1
+              },
+              "Theorem__This_problem_is_undecidable__RE_complete__": {
+                "opacity": 1
+              },
+              "halting_linear": {
+                "opacity": 1
+              },
+              "regular_reachability": {
+                "opacity": 1
+              },
+              "Group_2": {
+                "opacity": 1
+              }
+            }
+          }
+        ],
+        "keywords": [
+          "reducing reachability to a homomorphism problem",
+          "undecidability: hom"
+        ],
+        "eventId": "7",
+        "originalParams": {
+          "Thm__Larose___Tesson__09___If_B_does_not_have_finite_duality__then_there_is_a_reduction_from__undirected__graph_reachability_to_Hom_Fin__B__": {
+            "opacity": 1
+          },
+          "Proof_idea__Associate_to_every_B_a_structure_B_X_such_that_B_has_finite_duality___some_path_condition_on_B_X__Reduce_a_non_reachability_instance__G_s_t__to_G___X_____B": {
+            "opacity": 1
+          },
+          "__G___B_X_": {
+            "opacity": 1
+          },
+          "Goal__Use_this_idea_to_show__if_B_does_not_have_finite_duality__then_Hom_Aut__B__and_HomReg_Aut__B__are_undecidable_": {
+            "opacity": 1
+          },
+          "arbitrary_homomorphisms": {
+            "opacity": 1
+          },
+          "regular_homomorphisms": {
+            "opacity": 1
+          },
+          "Same_reduction__and_show_that_the_construction_preserves_automaticity_": {
+            "opacity": 1
+          }
+        }
+      },
+      {
+        "type": "show",
+        "id": "summary_undecidability",
+        "enabled": "enabled",
+        "name": "summary undecidability",
+        "merged": false,
+        "keywords": [
+          "Key ingredients for undecidability: for graphs without finite duality, unreachability reduces to a Hom problem. construction preserves automaticity the “regular” version of unreachability is also undecidable over automatic graphs.",
+          "summary undecidability"
+        ],
+        "eventId": "9"
+      },
+      {
+        "type": "child",
+        "name": "last zoom of dichotomy",
+        "id": "last_zoom_of_dichotomy",
+        "enabled": "enabled",
+        "merged": false,
+        "children": [],
+        "keywords": [
+          "last zoom of dichotomy"
+        ],
+        "eventId": "10",
+        "originalParams": {}
+      }
+    ],
+    "keywords": [
+      "[Copy] A Dichotomy Theorem for Homomorphism",
+      "[Copy] Problems on Automatic Structures",
+      "Antoine Cuvelier ENS Paris Rémi Morvan CRIStAL, Univ. Lille",
+      "[Copy] 68NQRT Seminar · A Dichotomy Theorem for Homomorphism Problems on Automatic Structures · Antoine Cuvelier & Rémi Morvan",
+      "main-slide"
+    ],
+    "eventId": "root",
+    "originalParams": {
+      "summary_decidability": {
+        "opacity": 1
+      },
+      "summary_undecidability": {
+        "opacity": 1
+      }
+    }
+  },
+  "treeTimeLine": [],
+  "chronicleTimeLine": [],
+  "pdfFile": "2026_68nqrt_dichotomy.pdf"
+}
